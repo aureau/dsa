@@ -4,11 +4,11 @@
 
 | Left pane | Center pane | Optional right drawer |
 | --- | --- | --- |
-| Problem, examples, and constraints. | **Naive** and **Optimal** forms with blank free-text fields for technique, data structure, operations, time, and extra space. **Hint** and **Check my answer** sit under the forms. | **Cheat sheet** shows the Arrays & Hashing reference costs. Open it from the header and close it from the drawer. |
+| Problem, examples, and constraints. | **Naive** and **Optimal** forms with blank free-text fields for technique, data structure, operations, time, and extra space. **Hint** and **Check my answer** sit under the forms. | **Cheat sheet** shows the full Arrays & Hashing review, with Core toolbox, Recognition, Time complexity, and Space complexity sections. Open it from the header and close it from the drawer. |
 
-The desktop drawer occupies adjacent space and does not cover the problem or either form. Opening and closing it preserves the draft. On a narrow display the problem and forms can stack, with the same reference available on request. Keep all controls keyboard accessible and the input labels visible.
+The desktop drawer occupies adjacent space and can be widened with the divider while the problem and both forms stay visible. Drag the divider or use the arrow keys. Double-click or press Enter on the divider to reset the width. The browser remembers the preferred width. Core toolbox uses a table at wider drawer sizes and stacked entries at narrower sizes. Opening, closing, and switching sections preserves the draft. The reference content scrolls within the drawer so the section controls stay visible. On a narrow display the problem and forms can stack, with the same reference available on request. Keep all controls keyboard accessible and the input labels visible.
 
-Hints and the cheat sheet start closed on a new attempt. The hint provides the current drill's first nudge. The cheat sheet provides general operation costs. Keep the specific pattern and worked approaches out of the prompt view. Learners can leave a field blank and still check their work.
+Hints and the cheat sheet start closed on a new attempt. The hint provides the current drill's first nudge. The cheat sheet provides the deck’s general recognition cues and complexity guidance. Keep the specific pattern and worked approaches out of the prompt view. Learners can leave a field blank and still check their work.
 
 ## Checked comparison
 

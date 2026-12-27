@@ -48,12 +48,6 @@ The prompt, examples, and constraints are visible on open. Reveal the hint only 
 
 ## Shared cheat sheet
 
-| Operation | Time |
-| --- | --- |
-| Scan an array | `O(n)` |
-| Check membership in a list by scanning it | `O(n)` |
-| Look up or insert a key in a hash-based structure | `O(1)` average |
-
-Count how often each operation runs and what it costs per call. In extra-space analysis, count the additional storage allocated by the algorithm and state how output space is treated.
+The drawer presents the complete Arrays & Hashing review in four sections. **Core toolbox** covers six techniques with purpose, time, and auxiliary space. **Recognition** maps seven problem clues to techniques. **Time complexity** covers nine operation and loop patterns, and **Space complexity** covers five memory examples and four reminders. See the [reference content](../src/cheat-sheet.js).
 
 [Original Arrays & Hashing practice session](https://chatgpt.com/share/6b30a218-5a40-83ea-a4a7-465b529d1e9e)
